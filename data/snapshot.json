@@ -1,0 +1,29 @@
+{
+  "database": "dwbi_olist_logistics",
+  "exported_at_utc": "2026-12-20T03:23:48.545285+00:00",
+  "model_version": "logreg_calendar_colab_v1",
+  "orders": 99441,
+  "orders_with_prediction": 52777,
+  "global_test_metrics": {
+    "n": 52777,
+    "positive_count": 4078,
+    "late_rate": 0.07726850711484169,
+    "roc_auc": 0.6807993752214374,
+    "average_precision": 0.15068262379075034,
+    "brier": 0.07090403397191543,
+    "accuracy": 0.3408681812153021,
+    "precision": 0.09774436090225563,
+    "recall": 0.9149092692496321,
+    "f1": 0.1766195649601174,
+    "confusion_matrix": {
+      "tn": 14259,
+      "fp": 34440,
+      "fn": 347,
+      "tp": 3731
+    }
+  },
+  "threshold": 0.017998549202061436,
+  "source_csv_sha256": "a1c88320be768090a222b2772304ac54e865a7969e751ec06d9c61a75f0a4c6b",
+  "streamlit_is_listed_in_assignment": false,
+  "database_modified": false
+}

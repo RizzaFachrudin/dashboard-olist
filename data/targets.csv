@@ -1,0 +1,8 @@
+﻿kpi_code,kpi_name,unit_name,direction_name,baseline_value,target_value,baseline_start,baseline_end_exclusive,evaluation_start,evaluation_end_exclusive,assumption_text
+KPI01,Ketepatan pengiriman,persen,>=,94.35131027495049,96.35131027495049,2017-01-01,2018-01-01,2018-01-01,2018-09-01,"Skenario akademik: baseline OTD 2017 +2 poin persentase, maksimum 100%."
+KPI02,Rata-rata durasi pemenuhan pesanan,hari,<=,13.025526681137858,11.722974013024073,2017-01-01,2018-01-01,2018-01-01,2018-09-01,Skenario akademik: durasi 10% di bawah baseline 2017.
+KPI03,Rata-rata durasi persiapan sampai serah,hari,<=,3.0268827108849297,2.724194439796437,2017-01-01,2018-01-01,2018-01-01,2018-09-01,Skenario akademik: durasi 10% di bawah baseline 2017.
+KPI04,Rata-rata durasi transit,hari,<=,9.593968873084195,8.634571985775777,2017-01-01,2018-01-01,2018-01-01,2018-09-01,Skenario akademik: durasi 10% di bawah baseline 2017.
+KPI05,Rata-rata hari keterlambatan pada pesanan terlambat,hari,<=,11.754993885038727,10.579494496534855,2017-01-01,2018-01-01,2018-01-01,2018-09-01,Skenario akademik: hari terlambat bersyarat 10% di bawah baseline 2017.
+KPI06,Rata-rata ongkir per pesanan,moneter/order,<=,22.07434946806061,22.07434946806061,2017-01-01,2018-01-01,2018-01-01,2018-09-01,"Skenario akademik: tidak melampaui baseline 2017. Ongkir tercatat, bukan biaya operasional. Baca bersama KPI01 dan komposisi pesanan."
+KPI07,Porsi ongkir terhadap nilai pesanan,persen,<=,13.850196674021747,13.850196674021747,2017-01-01,2018-01-01,2018-01-01,2018-09-01,Skenario akademik: rasio total ongkir terhadap total nilai barang+ongkir tidak melampaui baseline 2017. Baca bersama KPI01 dan komposisi pesanan.

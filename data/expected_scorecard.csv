@@ -1,0 +1,8 @@
+﻿kpi_code,kpi_name,unit_name,direction_name,baseline_value,target_value,evaluation_start,evaluation_end_exclusive,actual_value,numerator,denominator,denominator_unit,eligible_orders,monetary_orders,achievement_status,target_type
+KPI01,Ketepatan pengiriman,persen,>=,94.35131027495049,96.35131027495049,2018-01-01,2018-09-01,92.27314928851582,48699.0,52777.00,pesanan,52777,52777,Tidak tercapai,Skenario akademik
+KPI02,Rata-rata durasi pemenuhan pesanan,hari,<=,13.025526681137858,11.722974013024073,2018-01-01,2018-09-01,12.137693076529663,640591.027500006,52777.00,pesanan,52777,52777,Tidak tercapai,Skenario akademik
+KPI03,Rata-rata durasi persiapan sampai serah,hari,<=,3.0268827108849297,2.724194439796437,2018-01-01,2018-09-01,2.6542970263325203,136722.8398263881,51510.00,pesanan,52777,52777,Tercapai,Skenario akademik
+KPI04,Rata-rata durasi transit,hari,<=,9.593968873084195,8.634571985775777,2018-01-01,2018-09-01,9.136335707403427,482188.3896296307,52777.00,pesanan,52777,52777,Tidak tercapai,Skenario akademik
+KPI05,Rata-rata hari keterlambatan pada pesanan terlambat,hari,<=,11.754993885038727,10.579494496534855,2018-01-01,2018-09-01,9.93182932810201,40502.0,4078.00,pesanan,52777,52777,Tercapai,Skenario akademik
+KPI06,Rata-rata ongkir per pesanan,moneter/order,<=,22.07434946806061,22.07434946806061,2018-01-01,2018-09-01,23.369316937302234,1233362.44,52777.00,pesanan,52777,52777,Tidak tercapai,Skenario akademik
+KPI07,Porsi ongkir terhadap nilai pesanan,persen,<=,13.850196674021747,13.850196674021747,2018-01-01,2018-09-01,14.59508169251132,1233362.44,8450534.68,nilai moneter barang+ongkir,52777,52777,Tidak tercapai,Skenario akademik
